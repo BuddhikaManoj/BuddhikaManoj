@@ -1,5 +1,5 @@
 <h2> Hi, I'm Buddhika Manoj! <img src="https://media.giphy.com/media/mGcNjsfWAjY5AEZNw6/giphy.gif" width="50"></h2>
-<p><em>Passionate IT Undergraduate at <a href="https://uom.lk/">University of Moratuwa</a><img src="https://media.giphy.com/media/fYSnHlufseco8Fh93Z/giphy.gif" width="30">
+<p><em>Recent IT Graduate from the <a href="https://uom.lk/">University of Moratuwa</a><img src="https://media.giphy.com/media/fYSnHlufseco8Fh93Z/giphy.gif" width="30">
 </em></p>
 
 [![Static Badge](https://img.shields.io/badge/Linkedin-me?color=blue)](www.linkedin.com/in/buddhika-manoj-775114251)
